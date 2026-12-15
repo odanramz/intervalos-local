@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="vertical" android:padding="8dp"
+    android:background="@drawable/notification_training_surface">
+    <TextView android:id="@+id/notification_phase"
+        android:layout_width="match_parent" android:layout_height="28dp"
+        android:gravity="center" android:textColor="@color/notification_text" android:textStyle="bold"
+        android:maxLines="1" android:ellipsize="end" android:includeFontPadding="false"
+        android:autoSizeTextType="uniform" android:autoSizeMinTextSize="12sp"
+        android:autoSizeMaxTextSize="18sp" android:autoSizeStepGranularity="1sp" />
+    <FrameLayout android:layout_width="match_parent" android:layout_height="72dp">
+        <Chronometer android:id="@+id/notification_clock"
+            android:layout_width="match_parent" android:layout_height="match_parent"
+            android:gravity="center" android:fontFamily="sans-serif-condensed"
+            android:textStyle="bold" android:textColor="@color/notification_text"
+            android:singleLine="true" android:includeFontPadding="false"
+            android:autoSizeTextType="uniform" android:autoSizeMinTextSize="24sp"
+            android:autoSizeMaxTextSize="52sp" android:autoSizeStepGranularity="1sp" />
+        <TextView android:id="@+id/notification_frozen"
+            android:layout_width="match_parent" android:layout_height="match_parent"
+            android:gravity="center" android:fontFamily="sans-serif-condensed"
+            android:textStyle="bold" android:textColor="@color/notification_text"
+            android:singleLine="true" android:includeFontPadding="false" android:visibility="gone"
+            android:autoSizeTextType="uniform" android:autoSizeMinTextSize="24sp"
+            android:autoSizeMaxTextSize="52sp" android:autoSizeStepGranularity="1sp" />
+    </FrameLayout>
+    <TextView android:id="@+id/notification_round_label"
+        android:layout_width="match_parent" android:layout_height="24dp"
+        android:gravity="center" android:textColor="@color/notification_text"
+        android:maxLines="1" android:ellipsize="end" android:includeFontPadding="false"
+        android:autoSizeTextType="uniform" android:autoSizeMinTextSize="12sp"
+        android:autoSizeMaxTextSize="16sp" android:autoSizeStepGranularity="1sp" />
+    <TextView android:id="@+id/notification_routine"
+        android:layout_width="match_parent" android:layout_height="22dp"
+        android:gravity="center" android:textColor="@color/notification_secondary"
+        android:maxLines="1" android:ellipsize="end" android:includeFontPadding="false"
+        android:autoSizeTextType="uniform" android:autoSizeMinTextSize="12sp"
+        android:autoSizeMaxTextSize="14sp" android:autoSizeStepGranularity="1sp" />
+    <ProgressBar android:id="@+id/notification_progress" style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent" android:layout_height="4dp" android:layout_marginTop="6dp"
+        android:indeterminate="false" android:max="100"
+        android:progressTint="@color/notification_text" android:progressBackgroundTint="@color/notification_track" />
+</LinearLayout>

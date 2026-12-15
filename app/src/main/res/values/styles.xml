@@ -1,0 +1,11 @@
+<resources>
+    <style name="Base.Theme.BoxingTimer" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#101214</item>
+        <item name="android:colorAccent">#62D995</item>
+        <item name="android:statusBarColor">#101214</item>
+        <item name="android:navigationBarColor">#101214</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <style name="Theme.BoxingTimer" parent="Base.Theme.BoxingTimer"/>
+</resources>

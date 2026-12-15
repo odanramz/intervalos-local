@@ -1,0 +1,4 @@
+<resources><style name="Theme.Intervalos.Launch" parent="Theme.BoxingTimer">
+<item name="android:windowBackground">#000000</item><item name="android:statusBarColor">#000000</item><item name="android:navigationBarColor">#000000</item>
+<item name="android:windowSplashScreenBackground">#000000</item><item name="android:windowSplashScreenAnimatedIcon">@drawable/launch_empty</item><item name="android:windowSplashScreenAnimationDuration">0</item>
+</style></resources>

@@ -1,0 +1,5 @@
+<resources>
+    <style name="Theme.BoxingTimer" parent="Base.Theme.BoxingTimer">
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+</resources>

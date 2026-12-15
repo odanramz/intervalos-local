@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Superficie propia sólida: contraste estable dentro del marco del sistema. -->
+    <color name="notification_surface">#151A20</color>
+    <color name="notification_text">#FFFFFF</color>
+    <color name="notification_secondary">#C2CBD5</color>
+    <color name="notification_track">#46515F</color>
+    <color name="notification_preparation">#FFD54F</color>
+    <color name="notification_round">#69F0AE</color>
+    <color name="notification_rest">#FF8A80</color>
+</resources>

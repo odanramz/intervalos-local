@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="48dp"
+    android:orientation="horizontal" android:gravity="center_vertical"
+    android:paddingHorizontal="8dp" android:paddingVertical="2dp"
+    android:background="@drawable/notification_training_surface">
+    <FrameLayout android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1.2">
+        <Chronometer android:id="@+id/notification_clock"
+            android:layout_width="match_parent" android:layout_height="match_parent"
+            android:gravity="center_vertical" android:fontFamily="sans-serif-condensed"
+            android:textStyle="bold" android:textColor="@color/notification_text"
+            android:singleLine="true" android:includeFontPadding="false"
+            android:autoSizeTextType="uniform" android:autoSizeMinTextSize="16sp"
+            android:autoSizeMaxTextSize="30sp" android:autoSizeStepGranularity="1sp" />
+        <TextView android:id="@+id/notification_frozen"
+            android:layout_width="match_parent" android:layout_height="match_parent"
+            android:gravity="center_vertical" android:fontFamily="sans-serif-condensed"
+            android:textStyle="bold" android:textColor="@color/notification_text"
+            android:singleLine="true" android:includeFontPadding="false" android:visibility="gone"
+            android:autoSizeTextType="uniform" android:autoSizeMinTextSize="16sp"
+            android:autoSizeMaxTextSize="30sp" android:autoSizeStepGranularity="1sp" />
+    </FrameLayout>
+    <TextView android:id="@+id/notification_phase"
+        android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"
+        android:layout_marginStart="8dp" android:gravity="center_vertical|end"
+        android:textColor="@color/notification_text" android:textStyle="bold"
+        android:maxLines="2" android:ellipsize="end" android:includeFontPadding="false"
+        android:autoSizeTextType="uniform" android:autoSizeMinTextSize="12sp"
+        android:autoSizeMaxTextSize="16sp" android:autoSizeStepGranularity="1sp" />
+</LinearLayout>

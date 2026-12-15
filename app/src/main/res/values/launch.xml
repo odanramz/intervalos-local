@@ -1,0 +1,3 @@
+<resources><style name="Theme.Intervalos.Launch" parent="Theme.BoxingTimer">
+<item name="android:windowBackground">#000000</item><item name="android:statusBarColor">#000000</item><item name="android:navigationBarColor">#000000</item>
+</style></resources>
