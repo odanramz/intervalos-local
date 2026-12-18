@@ -31,7 +31,7 @@ El resultado esperado es `app/build/outputs/apk/debug/app-debug.apk`. La versió
 .\gradlew.bat :engine:test :session:test --dependency-verification=strict --no-daemon
 ~~~
 
-En dos ensayos separados pasaron 44 pruebas de motor y 354 de sesión, 398 en total. Son pruebas JVM de los módulos compartidos. Los ensayos usaron Gradle local, verificación estricta y copias de una caché preparada. Para resolver JUnit 5.13.4 sin conexión se usó además un repositorio Maven temporal limitado a los componentes de prueba verificados. Esos recursos auxiliares quedan fuera de la instantánea. Los comandos describen el flujo habitual y su ejecución en un equipo recién preparado queda por validar.
+En dos ensayos separados pasaron 44 pruebas de motor y 354 de sesión, 398 en total. Son pruebas JVM de los módulos compartidos. Los ensayos usaron Gradle local, verificación estricta y copias de una caché preparada. Para resolver JUnit 5.13.4 sin conexión se usó además un repositorio Maven temporal limitado a los componentes de prueba verificados. Esos recursos auxiliares quedan fuera de la instantánea. La compilación debug se verificó en Windows con una caché de Gradle inicialmente vacía y con el JDK y el SDK ya instalados. Falta repetir la compilación y las pruebas JVM en otro equipo siguiendo esta guía.
 
 Con las fuentes recuperadas de esta línea se generó un APK debug sin conexión y con verificación estricta. En una instalación nueva en un dispositivo físico se comprobaron los sonidos predeterminados con la pantalla bloqueada y la persistencia de una rutina. El ensayo no cubre actualizaciones de CROWNO Estable ni garantiza el comportamiento en otros dispositivos.
 
